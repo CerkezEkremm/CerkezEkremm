@@ -4,8 +4,8 @@
 
 *Machine Intelligence, Resident Assistant*
 
-**Windows için tamamen yerel çalışan, Türkçe sesli asistan.** "Hey Mira" ya da çift alkışla uyanır, komutu anlar, işi
-yapar ve sesli cevap verir.
+**Windows için Türkçe sesli asistan.** "Hey Mira" ya da çift alkışla uyanır, komutu anlar, işi yapar ve sesli cevap
+verir. Sesin bilgisayarından çıkmaz.
 
 <img src="gorseller/mira.png" width="100%" alt="M.I.R.A. ana ekranı: sohbet, hızlı komutlar ve bilgisayar durumu">
 
