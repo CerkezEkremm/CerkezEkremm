@@ -1,38 +1,29 @@
-# Merhaba, ben Çerkez Ekrem
+<img src="gorseller/kapak.svg" width="100%" alt="EKRCTL LABS: Çerkez Ekrem Arıkan. C#, SQL ve Python">
 
-Windows için **tamamen yerel çalışan, Türkçe sesli asistan** geliştiriyorum. Ses tanıma, sohbet modeli ve konuşma
-buluta gitmeden kendi bilgisayarımda çalışıyor.
+## M.I.R.A.
 
-*I'm building Mira, a Turkish voice assistant for Windows. Speech recognition, the chat model and speech synthesis
-all run locally, with no paid APIs.*
+*Machine Intelligence, Resident Assistant*
 
-## Mira
+**Windows için tamamen yerel çalışan, Türkçe sesli asistan.** "Hey Mira" ya da çift alkışla uyanır, komutu anlar, işi
+yapar ve sesli cevap verir.
 
-"Hey Mira" ya da çift alkışla uyanır, Türkçe komutu anlar, işi yapar ve sesli cevap verir.
+<img src="gorseller/mira.png" width="100%" alt="M.I.R.A. ana ekranı: sohbet, hızlı komutlar ve bilgisayar durumu">
 
-- **Bilgisayarı yönetir:** uygulama, pencere, ses, dosya, güncelleme ve müzik.
-- **Günü düzenler:** takvim, hatırlatıcı, zamanlayıcı ve sabah özeti.
-- **Ekranı okur:** ekrandaki yazıyı okur, "Kaydet düğmesine bas" gibi istekleri yerine getirir.
-- **Sınırını bilir:** e-posta göndermez, kalıcı olarak silmez, ödeme düğmesine basmaz.
+`Python` `Whisper` `Vosk` `Ollama` `pywebview`
 
-| | |
-|---|---|
-| Ses tanıma | Whisper large-v3 (Türkçe ince ayar), faster-whisper, CUDA |
-| Uyandırma | Silero VAD, Vosk, Whisper doğrulaması |
-| Sohbet | Ollama üzerinde damıtılmış 4B model |
-| Konuşma | Pocket TTS (Türkçe) |
-| Arayüz | Python, pywebview, HTML / CSS / JavaScript |
-| Test | 950'den fazla otomatik test, gerçek mikrofonla denemeler |
+## Diğer projeler
 
-İnternet yalnızca hava durumu, haber, müzik ve araştırma gibi işlerde kullanılıyor.
+<p>
+<img src="gorseller/kargo.svg" width="49%" alt="CargoTrack: kargo takip ve yönetim. C#, .NET, EF Core, SQL Server">
+<img src="gorseller/yagis.svg" width="49%" alt="Yağış Takip ve Analiz: şehir şehir yağış verisi ve grafikler. C#, SQL Server">
+<img src="gorseller/kutuphane.svg" width="49%" alt="Kütüphane Otomasyonu: kitap ve ödünç alma takibi. C#, SQL Server">
+<img src="gorseller/oyun.svg" width="49%" alt="2D platform oyunu: düşman, sağlık ve envanter sistemi. Unity, C#">
+</p>
 
-## Nasıl çalışıyorum
+## Beceriler
 
-- Ölçmeden "çalışıyor" demem; başarısız sonuçları da not ederim.
-- Yapay zekâ kodlama araçlarıyla (Claude Code, Codex) geliştiriyorum. Hedefleri ve kararları ben belirliyorum,
-  gerçek cihaz denemelerini ben yapıyorum.
-- Önce gizlilik: yerelde yapılabilen iş yerelde kalır.
+`C#` `.NET` `SQL Server` `Python` `Java` `Unity`
 
-## İlgi alanlarım
+**Sertifikalar:** Cisco Networking Basics · Cisco Introduction to Cybersecurity
 
-Yerel yapay zekâ · Türkçe ses teknolojileri · Windows otomasyonu
+**[LinkedIn'de bana ulaşın →](https://www.linkedin.com/in/cerkez-ekrem-arikan)**
